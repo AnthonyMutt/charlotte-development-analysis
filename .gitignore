@@ -1,0 +1,15 @@
+# Data (re-downloadable via src/download_data.py — not committed)
+data/
+*.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
